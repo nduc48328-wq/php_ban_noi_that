@@ -1,0 +1,520 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "name": "Hà Nội",
+      "districts": [
+        {"id": 101, "name": "Ba Đình", "wards": [{"id": 10101, "name": "Phương Liễu Giai"}, {"id": 10102, "name": "Phường Phúc Tân"}]},
+        {"id": 102, "name": "Hoàn Kiếm", "wards": [{"id": 10201, "name": "Phường Hàng Bạc"}, {"id": 10202, "name": "Phường Hàng Gai"}]}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "TP. Hồ Chí Minh",
+      "districts": [
+        {"id": 201, "name": "Quận 1", "wards": [{"id": 20101, "name": "Phường Bến Nghé"}, {"id": 20102, "name": "Phường Bến Thành"}]},
+        {"id": 202, "name": "Quận 2", "wards": [{"id": 20201, "name": "Phường An Khánh"}, {"id": 20202, "name": "Phường An Phú"}]},
+        {"id": 203, "name": "Quận 3", "wards": [{"id": 20301, "name": "Phường 1"}, {"id": 20302, "name": "Phường 2"}]},
+        {"id": 204, "name": "Quận 4", "wards": [{"id": 20401, "name": "Phường 1"}, {"id": 20402, "name": "Phường 2"}]},
+        {"id": 205, "name": "Quận 5", "wards": [{"id": 20501, "name": "Phường 1"}, {"id": 20502, "name": "Phường Tân Định"}]},
+        {"id": 206, "name": "Quận 6", "wards": [{"id": 20601, "name": "Phường 1"}, {"id": 20602, "name": "Phường 6"}]},
+        {"id": 207, "name": "Quận 7", "wards": [{"id": 20701, "name": "Phường Tân Hưng"}, {"id": 20702, "name": "Phường Tân Thương"}]},
+        {"id": 208, "name": "Quận 8", "wards": [{"id": 20801, "name": "Phường 1"}, {"id": 20802, "name": "Phường 16"}]},
+        {"id": 209, "name": "Quận 9", "wards": [{"id": 20901, "name": "Phường Long Bình"}, {"id": 20902, "name": "Phường Long Trường"}]},
+        {"id": 210, "name": "Quận 10", "wards": [{"id": 21001, "name": "Phường 1"}, {"id": 21002, "name": "Phường 7"}]},
+        {"id": 211, "name": "Quận 11", "wards": [{"id": 21101, "name": "Phường 1"}, {"id": 21102, "name": "Phường 6"}]},
+        {"id": 212, "name": "Quận 12", "wards": [{"id": 21201, "name": "Phường Tân Chánh Hiệp"}, {"id": 21202, "name": "Phường Trung Mỹ Tây"}]}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Hải Phòng",
+      "districts": [
+        {"id": 301, "name": "Hồng Bàng", "wards": [{"id": 30101, "name": "Phường Sở Dầu"}, {"id": 30102, "name": "Phường Minh Khai"}]},
+        {"id": 302, "name": "Hải An", "wards": [{"id": 30201, "name": "Phường Đằng Leng"}, {"id": 30202, "name": "Phường Đằng Hải"}]},
+        {"id": 303, "name": "Ngô Quyền", "wards": [{"id": 30301, "name": "Phường Máy Chai"}, {"id": 30302, "name": "Phường Quán Toan"}]}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Đà Nẵng",
+      "districts": [
+        {"id": 401, "name": "Hải Châu", "wards": [{"id": 40101, "name": "Phường Thạch Thang"}, {"id": 40102, "name": "Phường Thanh Bình"}]},
+        {"id": 402, "name": "Thanh Khê", "wards": [{"id": 40201, "name": "Phường Thanh Khê Tây"}, {"id": 40202, "name": "Phường Thanh Khê Đông"}]},
+        {"id": 403, "name": "Sơn Trà", "wards": [{"id": 40301, "name": "Phường Mân Thái"}, {"id": 40302, "name": "Phường Nại Hiên Đông"}]}
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Hải Dương",
+      "districts": [
+        {"id": 501, "name": "Hải Dương", "wards": [{"id": 50101, "name": "Phường Phạm Hữu Lầu"}, {"id": 50102, "name": "Phường Cầu Đắc"}]},
+        {"id": 502, "name": "Kinh Môn", "wards": [{"id": 50201, "name": "Thị trấn Kinh Môn"}, {"id": 50202, "name": "Xã Tân Dân"}]}
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Hưng Yên",
+      "districts": [
+        {"id": 601, "name": "Hưng Yên", "wards": [{"id": 60101, "name": "Phường Tân Hồng"}, {"id": 60102, "name": "Phường Thành Công"}]},
+        {"id": 602, "name": "Kim Động", "wards": [{"id": 60201, "name": "Thị trấn Kim Động"}, {"id": 60202, "name": "Xã Yên Phương"}]}
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Thái Bình",
+      "districts": [
+        {"id": 701, "name": "Thái Bình", "wards": [{"id": 70101, "name": "Phường Đông Kinh"}, {"id": 70102, "name": "Phường Kỳ Bá"}]},
+        {"id": 702, "name": "Quỳnh Phụ", "wards": [{"id": 70201, "name": "Thị trấn Quỳnh Phụ"}, {"id": 70202, "name": "Xã Quỳnh Sơn"}]}
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Thái Nguyên",
+      "districts": [
+        {"id": 801, "name": "Thái Nguyên", "wards": [{"id": 80101, "name": "Phường Tích Lương"}, {"id": 80102, "name": "Phường Tân Thương"}]},
+        {"id": 802, "name": "Sơn Dương", "wards": [{"id": 80201, "name": "Thị trấn Sơn Dương"}, {"id": 80202, "name": "Xã Định Hóa"}]}
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Lạng Sơn",
+      "districts": [
+        {"id": 901, "name": "Lạng Sơn", "wards": [{"id": 90101, "name": "Phường Đặng Cương"}, {"id": 90102, "name": "Phường Tân Hưởng"}]},
+        {"id": 902, "name": "Cao Lộc", "wards": [{"id": 90201, "name": "Thị trấn Cao Lộc"}, {"id": 90202, "name": "Xã Liên Hoa"}]}
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Quảng Ninh",
+      "districts": [
+        {"id": 1001, "name": "Hạ Long", "wards": [{"id": 100101, "name": "Phường Hạ Long"}, {"id": 100102, "name": "Phường Bãi Cháy"}]},
+        {"id": 1002, "name": "Móng Cái", "wards": [{"id": 100201, "name": "Phường Móng Cái"}, {"id": 100202, "name": "Xã Tân Hiệp"}]}
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Bắc Giang",
+      "districts": [
+        {"id": 1101, "name": "Bắc Giang", "wards": [{"id": 110101, "name": "Phường Dân Tiến"}, {"id": 110102, "name": "Phường Dân Hòa"}]},
+        {"id": 1102, "name": "Yên Thế", "wards": [{"id": 110201, "name": "Thị trấn Yên Thế"}, {"id": 110202, "name": "Xã Yên Dương"}]}
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Bắc Kạn",
+      "districts": [
+        {"id": 1201, "name": "Bắc Kạn", "wards": [{"id": 120101, "name": "Phường Tân Thành"}, {"id": 120102, "name": "Xã Đình Cả"}]},
+        {"id": 1202, "name": "Chợ Đồn", "wards": [{"id": 120201, "name": "Thị trấn Chợ Đồn"}, {"id": 120202, "name": "Xã Yên Dũng"}]}
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Cao Bằng",
+      "districts": [
+        {"id": 1301, "name": "Cao Bằng", "wards": [{"id": 130101, "name": "Phường Hoàng Văn Thụ"}, {"id": 130102, "name": "Xã Thanh Chương"}]},
+        {"id": 1302, "name": "Bảo Lâm", "wards": [{"id": 130201, "name": "Thị trấn Bảo Lâm"}, {"id": 130202, "name": "Xã Thanh Sơn"}]}
+      ]
+    },
+    {
+      "id": 14,
+      "name": "An Giang",
+      "districts": [
+        {"id": 1401, "name": "Long Xuyên", "wards": [{"id": 140101, "name": "Phường Mỹ Bình"}, {"id": 140102, "name": "Phường Quới Đông"}]},
+        {"id": 1402, "name": "Châu Đốc", "wards": [{"id": 140201, "name": "Phường Châu Đốc"}, {"id": 140202, "name": "Xã Nhơn Ái"}]}
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Bình Dương",
+      "districts": [
+        {"id": 1501, "name": "Thủ Dầu Một", "wards": [{"id": 150101, "name": "Phường Hiệp Thành"}, {"id": 150102, "name": "Phường An Bình"}]},
+        {"id": 1502, "name": "Bến Cát", "wards": [{"id": 150201, "name": "Phường Mỹ Phước"}, {"id": 150202, "name": "Phường Tân Vạn"}]}
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Bình Phước",
+      "districts": [
+        {"id": 1601, "name": "Đồng Xoài", "wards": [{"id": 160101, "name": "Phường Tân Bình"}, {"id": 160102, "name": "Phường Tây Sơn"}]},
+        {"id": 1602, "name": "Bình Long", "wards": [{"id": 160201, "name": "Thị xã Bình Long"}, {"id": 160202, "name": "Xã Phước Ninh"}]}
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Bình Thuận",
+      "districts": [
+        {"id": 1701, "name": "Phan Thiết", "wards": [{"id": 170101, "name": "Phường Phú Hai"}, {"id": 170102, "name": "Phường Tân Thành"}]},
+        {"id": 1702, "name": "La Gi", "wards": [{"id": 170201, "name": "Thị xã La Gi"}, {"id": 170202, "name": "Xã Tân Phú"}]}
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Cần Thơ",
+      "districts": [
+        {"id": 1801, "name": "Ninh Kiều", "wards": [{"id": 180101, "name": "Phường Cái Khế"}, {"id": 180102, "name": "Phường An Phú"}]},
+        {"id": 1802, "name": "Bình Thủy", "wards": [{"id": 180201, "name": "Phường Bình Thủy"}, {"id": 180202, "name": "Xã Phong Điền"}]}
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Cà Mau",
+      "districts": [
+        {"id": 1901, "name": "Cà Mau", "wards": [{"id": 190101, "name": "Phường 1"}, {"id": 190102, "name": "Phường 2"}]},
+        {"id": 1902, "name": "U Minh", "wards": [{"id": 190201, "name": "Thị trấn U Minh"}, {"id": 190202, "name": "Xã Đất Mũi"}]}
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Đắk Lắk",
+      "districts": [
+        {"id": 2001, "name": "Buôn Ma Thuột", "wards": [{"id": 200101, "name": "Phường Tây Sơn"}, {"id": 200102, "name": "Phường Tự An"}]},
+        {"id": 2002, "name": "Krông Búk", "wards": [{"id": 200201, "name": "Thị trấn Krông Búk"}, {"id": 200202, "name": "Xã Krông Kmar"}]}
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Đắk Nông",
+      "districts": [
+        {"id": 2101, "name": "Gia Nghĩa", "wards": [{"id": 210101, "name": "Phường Tây Sơn"}, {"id": 210102, "name": "Xã Đắk Nông"}]},
+        {"id": 2102, "name": "Đắk Mil", "wards": [{"id": 210201, "name": "Thị trấn Đắk Mil"}, {"id": 210202, "name": "Xã Đắk Drô"}]}
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Điện Biên",
+      "districts": [
+        {"id": 2201, "name": "Điện Biên Phủ", "wards": [{"id": 220101, "name": "Phường Tân Thành"}, {"id": 220102, "name": "Xã Mường Thanh"}]},
+        {"id": 2202, "name": "Mường Ảng", "wards": [{"id": 220201, "name": "Thị trấn Mường Ảng"}, {"id": 220202, "name": "Xã Mường Chung"}]}
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Đồng Nai",
+      "districts": [
+        {"id": 2301, "name": "Biên Hòa", "wards": [{"id": 230101, "name": "Phường Thống Nhất"}, {"id": 230102, "name": "Phường Hiệp Hòa"}]},
+        {"id": 2302, "name": "Long Khánh", "wards": [{"id": 230201, "name": "Phường Phú Hữu"}, {"id": 230202, "name": "Xã Long Tân"}]}
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Đồng Tháp",
+      "districts": [
+        {"id": 2401, "name": "Cao Lãnh", "wards": [{"id": 240101, "name": "Phường 1"}, {"id": 240102, "name": "Phường 4"}]},
+        {"id": 2402, "name": "Hồng Ngu", "wards": [{"id": 240201, "name": "Thị xã Hồng Ngu"}, {"id": 240202, "name": "Xã Tân Hương"}]}
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Gia Lai",
+      "districts": [
+        {"id": 2501, "name": "Pleiku", "wards": [{"id": 250101, "name": "Phường Tây Sơn"}, {"id": 250102, "name": "Phường Yên Thế"}]},
+        {"id": 2502, "name": "Chư Păh", "wards": [{"id": 250201, "name": "Thị trấn Chư Păh"}, {"id": 250202, "name": "Xã Chư Prăng"}]}
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Hà Giang",
+      "districts": [
+        {"id": 2601, "name": "Hà Giang", "wards": [{"id": 260101, "name": "Phường Quang Trung"}, {"id": 260102, "name": "Xã Tân Lập"}]},
+        {"id": 2602, "name": "Đông Văn", "wards": [{"id": 260201, "name": "Thị trấn Đông Văn"}, {"id": 260202, "name": "Xã Mèo Vạc"}]}
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Hà Nam",
+      "districts": [
+        {"id": 2701, "name": "Phủ Lý", "wards": [{"id": 270101, "name": "Phường Tân Dĩ"}, {"id": 270102, "name": "Phường Thượng Cát"}]},
+        {"id": 2702, "name": "Dương Sơn", "wards": [{"id": 270201, "name": "Thị trấn Dương Sơn"}, {"id": 270202, "name": "Xã Tân Xương"}]}
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Hà Tĩnh",
+      "districts": [
+        {"id": 2801, "name": "Hà Tĩnh", "wards": [{"id": 280101, "name": "Phường Trần Phú"}, {"id": 280102, "name": "Xã Lâm Sơn"}]},
+        {"id": 2802, "name": "Kỳ Anh", "wards": [{"id": 280201, "name": "Thị xã Kỳ Anh"}, {"id": 280202, "name": "Xã Kỳ Sơn"}]}
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Hải Dương",
+      "districts": [
+        {"id": 2901, "name": "Hải Dương", "wards": [{"id": 290101, "name": "Phường Phạm Hữu Lầu"}, {"id": 290102, "name": "Phường Cầu Đắc"}]},
+        {"id": 2902, "name": "Kinh Môn", "wards": [{"id": 290201, "name": "Thị trấn Kinh Môn"}, {"id": 290202, "name": "Xã Đức Tân"}]}
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Hòa Bình",
+      "districts": [
+        {"id": 3001, "name": "Hòa Bình", "wards": [{"id": 300101, "name": "Phường Tây Hòa"}, {"id": 300102, "name": "Xã Đoan Bài"}]},
+        {"id": 3002, "name": "Lương Sơn", "wards": [{"id": 300201, "name": "Thị trấn Lương Sơn"}, {"id": 300202, "name": "Xã Sơn Lôi"}]}
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Khánh Hòa",
+      "districts": [
+        {"id": 3101, "name": "Nha Trang", "wards": [{"id": 310101, "name": "Phường Phước Tân"}, {"id": 310102, "name": "Phường Xương Huân"}]},
+        {"id": 3102, "name": "Cam Ranh", "wards": [{"id": 310201, "name": "Phường Cam Phú"}, {"id": 310202, "name": "Phường Cam Lộc"}]}
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Kiên Giang",
+      "districts": [
+        {"id": 3201, "name": "Rạch Giá", "wards": [{"id": 320101, "name": "Phường Vĩnh Mỹ"}, {"id": 320102, "name": "Phường An Châu"}]},
+        {"id": 3202, "name": "Hà Tiên", "wards": [{"id": 320201, "name": "Phường Đông Hồ"}, {"id": 320202, "name": "Xã Vĩnh Hải"}]}
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Kon Tum",
+      "districts": [
+        {"id": 3301, "name": "Kon Tum", "wards": [{"id": 330101, "name": "Phường Tây Sơn"}, {"id": 330102, "name": "Xã Đức Xuân"}]},
+        {"id": 3302, "name": "Đắk Glei", "wards": [{"id": 330201, "name": "Thị trấn Đắk Glei"}, {"id": 330202, "name": "Xã Ngọc Hồi"}]}
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Lai Châu",
+      "districts": [
+        {"id": 3401, "name": "Lai Châu", "wards": [{"id": 340101, "name": "Phường Tân Tỉnh"}, {"id": 340102, "name": "Xã Tần Chề"}]},
+        {"id": 3402, "name": "Tân Uyên", "wards": [{"id": 340201, "name": "Thị trấn Tân Uyên"}, {"id": 340202, "name": "Xã Chư Ty"}]}
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Lâm Đồng",
+      "districts": [
+        {"id": 3501, "name": "Đà Lạt", "wards": [{"id": 350101, "name": "Phường 1"}, {"id": 350102, "name": "Phường 2"}]},
+        {"id": 3502, "name": "Lâm Hà", "wards": [{"id": 350201, "name": "Thị trấn Lâm Hà"}, {"id": 350202, "name": "Xã Lâm Sơn"}]}
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Lạng Sơn",
+      "districts": [
+        {"id": 3601, "name": "Lạng Sơn", "wards": [{"id": 360101, "name": "Phường Đặng Cương"}, {"id": 360102, "name": "Phường Tân Hưởng"}]},
+        {"id": 3602, "name": "Cao Lộc", "wards": [{"id": 360201, "name": "Thị trấn Cao Lộc"}, {"id": 360202, "name": "Xã Liên Hòa"}]}
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Long An",
+      "districts": [
+        {"id": 3701, "name": "Tân An", "wards": [{"id": 370101, "name": "Phường 1"}, {"id": 370102, "name": "Phường 2"}]},
+        {"id": 3702, "name": "Cần Giuộc", "wards": [{"id": 370201, "name": "Phường Cần Giuộc"}, {"id": 370202, "name": "Xã Hiệp Thạnh"}]}
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Nam Định",
+      "districts": [
+        {"id": 3801, "name": "Nam Định", "wards": [{"id": 380101, "name": "Phường Hàn Thuyên"}, {"id": 380102, "name": "Phường Lộc Hòa"}]},
+        {"id": 3802, "name": "Ý Yên", "wards": [{"id": 380201, "name": "Thị trấn Ý Yên"}, {"id": 380202, "name": "Xã Yên Trường"}]}
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Nghệ An",
+      "districts": [
+        {"id": 3901, "name": "Vinh", "wards": [{"id": 390101, "name": "Phường Hà Huy Tập"}, {"id": 390102, "name": "Phường Cửa Nam"}]},
+        {"id": 3902, "name": "Cửa Lò", "wards": [{"id": 390201, "name": "Phường Cửa Lò"}, {"id": 390202, "name": "Xã Quỳnh Lưu"}]}
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Ninh Bình",
+      "districts": [
+        {"id": 4001, "name": "Ninh Bình", "wards": [{"id": 400101, "name": "Phường Tràng An"}, {"id": 400102, "name": "Phường Cô Sơn"}]},
+        {"id": 4002, "name": "Tam Điệp", "wards": [{"id": 400201, "name": "Phường Tam Điệp"}, {"id": 400202, "name": "Xã Định Liên"}]}
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Ninh Thuận",
+      "districts": [
+        {"id": 4101, "name": "Phan Rang-Tháp Chàm", "wards": [{"id": 410101, "name": "Phường Phú Đông"}, {"id": 410102, "name": "Phường Phú Tài"}]},
+        {"id": 4102, "name": "Ninh Hải", "wards": [{"id": 410201, "name": "Thị xã Ninh Hải"}, {"id": 410202, "name": "Xã Ninh Sơn"}]}
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Phú Thọ",
+      "districts": [
+        {"id": 4201, "name": "Việt Trì", "wards": [{"id": 420101, "name": "Phường Tích Hợp"}, {"id": 420102, "name": "Phường Minh Phương"}]},
+        {"id": 4202, "name": "Hạ Hòa", "wards": [{"id": 420201, "name": "Thị trấn Hạ Hòa"}, {"id": 420202, "name": "Xã Sơn Thượng"}]}
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Phú Yên",
+      "districts": [
+        {"id": 4301, "name": "Tuy Hoà", "wards": [{"id": 430101, "name": "Phường Phú Hữu"}, {"id": 430102, "name": "Phường Tân Thành"}]},
+        {"id": 4302, "name": "Đồng Xuân", "wards": [{"id": 430201, "name": "Thị xã Đồng Xuân"}, {"id": 430202, "name": "Xã Phú Hòa"}]}
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Quảng Bình",
+      "districts": [
+        {"id": 4401, "name": "Đông Hà", "wards": [{"id": 440101, "name": "Phường Thạch Hãn"}, {"id": 440102, "name": "Phường Bắc Lũng"}]},
+        {"id": 4402, "name": "Quảng Trị", "wards": [{"id": 440201, "name": "Thị xã Quảng Trị"}, {"id": 440202, "name": "Xã Gio Linh"}]}
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Quảng Nam",
+      "districts": [
+        {"id": 4501, "name": "Tam Kỳ", "wards": [{"id": 450101, "name": "Phường Tân Thạnh"}, {"id": 450102, "name": "Phường Tân Sơn"}]},
+        {"id": 4502, "name": "Hội An", "wards": [{"id": 450201, "name": "Phường Minh An"}, {"id": 450202, "name": "Xã Cẩm Phô"}]}
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Quảng Ngãi",
+      "districts": [
+        {"id": 4601, "name": "Quảng Ngãi", "wards": [{"id": 460101, "name": "Phường Tịnh Phong"}, {"id": 460102, "name": "Xã Tịnh Khê"}]},
+        {"id": 4602, "name": "Dung Quất", "wards": [{"id": 460201, "name": "Thị xã Dung Quất"}, {"id": 460202, "name": "Xã Phổ Phong"}]}
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Sóc Trăng",
+      "districts": [
+        {"id": 4701, "name": "Sóc Trăng", "wards": [{"id": 470101, "name": "Phường 1"}, {"id": 470102, "name": "Phường 2"}]},
+        {"id": 4702, "name": "Bạc Liêu", "wards": [{"id": 470201, "name": "Phường 1"}, {"id": 470202, "name": "Phường 2"}]}
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Sơn La",
+      "districts": [
+        {"id": 4801, "name": "Sơn La", "wards": [{"id": 480101, "name": "Phường Quang Trung"}, {"id": 480102, "name": "Xã Chiềng Yên"}]},
+        {"id": 4802, "name": "Mường La", "wards": [{"id": 480201, "name": "Thị trấn Mường La"}, {"id": 480202, "name": "Xã Mường Song"}]}
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Tây Ninh",
+      "districts": [
+        {"id": 4901, "name": "Tây Ninh", "wards": [{"id": 490101, "name": "Phường 1"}, {"id": 490102, "name": "Phường 2"}]},
+        {"id": 4902, "name": "Gò Dầu", "wards": [{"id": 490201, "name": "Thị xã Gò Dầu"}, {"id": 490202, "name": "Xã Tân Đạo"}]}
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Thừa Thiên Huế",
+      "districts": [
+        {"id": 5001, "name": "Huế", "wards": [{"id": 500101, "name": "Phường Thuận Phước"}, {"id": 500102, "name": "Phường Vĩnh Ninh"}]},
+        {"id": 5002, "name": "Phú Lộc", "wards": [{"id": 500201, "name": "Thị trấn Phú Lộc"}, {"id": 500202, "name": "Xã Phú Mãn"}]}
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Tiền Giang",
+      "districts": [
+        {"id": 5101, "name": "Mỹ Tho", "wards": [{"id": 510101, "name": "Phường 1"}, {"id": 510102, "name": "Phường 2"}]},
+        {"id": 5102, "name": "Gò Công", "wards": [{"id": 510201, "name": "Thị xã Gò Công"}, {"id": 510202, "name": "Xã Gò Công Đông"}]}
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Trà Vinh",
+      "districts": [
+        {"id": 5201, "name": "Trà Vinh", "wards": [{"id": 520101, "name": "Phường 1"}, {"id": 520102, "name": "Phường 2"}]},
+        {"id": 5202, "name": "Cầu Ngang", "wards": [{"id": 520201, "name": "Thị xã Cầu Ngang"}, {"id": 520202, "name": "Xã Cầu Ngang"}]}
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Tuyên Quang",
+      "districts": [
+        {"id": 5301, "name": "Tuyên Quang", "wards": [{"id": 530101, "name": "Phường Tuyên Quang"}, {"id": 530102, "name": "Xã Yên Bình"}]},
+        {"id": 5302, "name": "Nà Hang", "wards": [{"id": 530201, "name": "Thị trấn Nà Hang"}, {"id": 530202, "name": "Xã Nà Hang"}]}
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Vĩnh Long",
+      "districts": [
+        {"id": 5401, "name": "Vĩnh Long", "wards": [{"id": 540101, "name": "Phường 1"}, {"id": 540102, "name": "Phường 2"}]},
+        {"id": 5402, "name": "Mang Thít", "wards": [{"id": 540201, "name": "Thị xã Mang Thít"}, {"id": 540202, "name": "Xã Mang Thít"}]}
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Vĩnh Phúc",
+      "districts": [
+        {"id": 5501, "name": "Vĩnh Yên", "wards": [{"id": 550101, "name": "Phường Tân Dân"}, {"id": 550102, "name": "Phường Tân Quang"}]},
+        {"id": 5502, "name": "Tam Dương", "wards": [{"id": 550201, "name": "Thị trấn Tam Dương"}, {"id": 550202, "name": "Xã Hạp Lĩnh"}]}
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Yên Bái",
+      "districts": [
+        {"id": 5601, "name": "Yên Bái", "wards": [{"id": 560101, "name": "Phường Minh Tân"}, {"id": 560102, "name": "Xã Tân Dân"}]},
+        {"id": 5602, "name": "Văn Yên", "wards": [{"id": 560201, "name": "Thị trấn Văn Yên"}, {"id": 560202, "name": "Xã Tân Thanh"}]}
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Bạc Liêu",
+      "districts": [
+        {"id": 5701, "name": "Bạc Liêu", "wards": [{"id": 570101, "name": "Phường 1"}, {"id": 570102, "name": "Phường 2"}]},
+        {"id": 5702, "name": "Hồng Dân", "wards": [{"id": 570201, "name": "Thị trấn Hồng Dân"}, {"id": 570202, "name": "Xã Hồng Lợi"}]}
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Bến Tre",
+      "districts": [
+        {"id": 5801, "name": "Bến Tre", "wards": [{"id": 580101, "name": "Phường 1"}, {"id": 580102, "name": "Phường 2"}]},
+        {"id": 5802, "name": "Châu Thành", "wards": [{"id": 580201, "name": "Thị xã Châu Thành"}, {"id": 580202, "name": "Xã Châu Phú"}]}
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Cần Lộc",
+      "districts": [
+        {"id": 5901, "name": "Cần Lộc", "wards": [{"id": 590101, "name": "Phường Tân An"}, {"id": 590102, "name": "Xã Cần Lộc"}]},
+        {"id": 5902, "name": "Thạch Hà", "wards": [{"id": 590201, "name": "Thị trấn Thạch Hà"}, {"id": 590202, "name": "Xã Thạch Kim"}]}
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Hải Phòng",
+      "districts": [
+        {"id": 6001, "name": "Đồ Sơn", "wards": [{"id": 600101, "name": "Phường Quảng Trường"}, {"id": 600102, "name": "Phường Bắc Sơn"}]},
+        {"id": 6002, "name": "Kiến An", "wards": [{"id": 600201, "name": "Phường Tây Hồ"}, {"id": 600202, "name": "Phường Tân Hưởng"}]}
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Hà Tây",
+      "districts": [
+        {"id": 6101, "name": "Hà Tây", "wards": [{"id": 610101, "name": "Phường Phốc An"}, {"id": 610102, "name": "Xã Đa Tốn"}]},
+        {"id": 6102, "name": "Chương Mỹ", "wards": [{"id": 610201, "name": "Thị trấn Chương Mỹ"}, {"id": 610202, "name": "Xã Chương Mỹ"}]}
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Quảng Trị",
+      "districts": [
+        {"id": 6201, "name": "Đông Hà", "wards": [{"id": 620101, "name": "Phường Hà Nam"}, {"id": 620102, "name": "Phường Tây Sơn"}]},
+        {"id": 6202, "name": "Cam Lộ", "wards": [{"id": 620201, "name": "Thị xã Cam Lộ"}, {"id": 620202, "name": "Xã Cam Thủy"}]}
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Tây Nam",
+      "districts": [
+        {"id": 6301, "name": "Tây Nam", "wards": [{"id": 630101, "name": "Phường 1"}, {"id": 630102, "name": "Phường 2"}]},
+        {"id": 6302, "name": "Tây Sơn", "wards": [{"id": 630201, "name": "Thị trấn Tây Sơn"}, {"id": 630202, "name": "Xã Tây Sơn"}]}
+      ]
+    }
+  ]
+}
